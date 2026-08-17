@@ -153,7 +153,7 @@ func (w *work) ListOutboundAwaitingVehicle() []*domain.Requisition {
 			out = append(out, r)
 		}
 	}
-	sort.SliceStable(out, func(i, j int) bool { return out[j].Beats(out[i]) })
+	sort.SliceStable(out, func(i, j int) bool { return out[i].Beats(out[j]) })
 	return out
 }
 
